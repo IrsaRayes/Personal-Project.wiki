@@ -1,0 +1,1 @@
+untuk progress pekan kedua ini saya masih memikirkan konsep dari aplikasi web yang akan saya buat, saya masih memikirkan matang matang bagaimana aplikasi web ini akan berjalan ke depannya. namun sejauh ini saya sudah bisa melihat gambaran aplikasi web yang akan saya buat, tetapi saya belum mulai scripting, dikarenakan untuk scripting saya masih sedikit bingung
