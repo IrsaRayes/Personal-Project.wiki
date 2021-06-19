@@ -8,3 +8,7 @@ membuat dashboard :
 
 
 ![image](https://user-images.githubusercontent.com/81349153/121867791-85ad9c00-cd2a-11eb-9fc4-9c02bd95e68c.png)
+
+Tampilan setelah data ditambah:
+
+![image](https://user-images.githubusercontent.com/81349153/122634720-08a76b80-d10a-11eb-8a32-906d14236a35.png)
